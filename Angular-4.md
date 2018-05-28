@@ -2,17 +2,25 @@
 
 Is based on components, directives, services
 
-Tools to create a project (https://cli.angular.io)
+Installing angular to create a project (https://cli.angular.io)
 
-npm (north package manager) 
-
+## Install node.js
 curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
 sudo apt-get install -y nodejs
- 
-(already comes with npm)
 
-angular cli
- 
+npm (north package manager), already comes with node.js
+
+## Install angular
+angular cli (-g = globally )
+sudo npm install -g @angular/cli
+
+## Create project
+ng new my-infinity-app
+
+cd my-infinity-app
+
+ng serve
+
 
 ##References:
 
