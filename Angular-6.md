@@ -1,4 +1,4 @@
-**Angular 4**
+**Angular 6**
 
 Is based on components, directives, services
 
