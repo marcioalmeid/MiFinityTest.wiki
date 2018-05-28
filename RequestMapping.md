@@ -37,7 +37,7 @@ public class IndexController {
 }
 `
 
-Note that in this case all request to /home will be handled by get(), in other hand all request to /home/index will be treated by index().
+Note that in this case all request to /home will be handled by get(), in another hand, all request to /home/index will be treated by index().
 
 
 ***
@@ -72,7 +72,7 @@ public class IndexController {
 
 }
 ´
-Note we can use patterns like wildcards and ant-style paths, this means all these request:
+Note we can use patterns like wildcards and ant-style paths, this means all these requests:
 [Your URL]/home
 
 [Your URL]/home/page
