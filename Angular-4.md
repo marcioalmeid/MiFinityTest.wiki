@@ -13,3 +13,7 @@ sudo apt-get install -y nodejs
 
 angular cli
  
+
+##References:
+
+https://www.youtube.com/watch?v=cdlbFEsAGXo&list=PLz5rnvLVJX5VQZdTz4MTE52aKto-MoPwB
