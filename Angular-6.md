@@ -150,9 +150,42 @@ Every component must be declared in exactly one NgModule.
 
 import { HeroesComponent } from './heroes/heroes.component';
 
+## Create List
 
+Create a file called mock-heroes.ts in the src/app/ 
 
+**src/app/mock-heroes.ts**
 
+import { Hero } from './hero';
+
+export const HEROES: Hero[] = [
+  { id: 11, name: 'Mr. Nice' },
+  { id: 12, name: 'Narco' },
+  { id: 13, name: 'Bombasto' },
+  { id: 14, name: 'Celeritas' },
+  { id: 15, name: 'Magneta' },
+  { id: 16, name: 'RubberMan' },
+  { id: 17, name: 'Dynama' },
+  { id: 18, name: 'Dr IQ' },
+  { id: 19, name: 'Magma' },
+  { id: 20, name: 'Tornado' }
+];
+
+##TS  Display heroes 
+src/app/heroes/heroes.component.ts
+
+import { HEROES } from '../mock-heroes';
+
+##Create the property
+heroes = HEROES
+
+##HTML
+<h2>My Heroes</h2>
+<ul class="heroes">
+  <li>
+    <span class="badge">{{hero.id}}</span> {{hero.name}}
+  </li>
+</ul>
 
 ##References:
 https://angular.io/tutorial/toh-pt1
