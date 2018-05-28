@@ -6,4 +6,10 @@ Tools to create a project (https://cli.angular.io)
 
 npm (north package manager) 
 
-Install in Ubuntu: sudo apt-get install npm
+curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
+sudo apt-get install -y nodejs
+ 
+(already comes with npm)
+
+angular cli
+ 
