@@ -82,7 +82,7 @@ export class HeroesComponent implements OnInit {
 * heroes.component.spec.ts
 
 * heroes.component.html 
-
+![component html](https://www.dropbox.com/s/9fladzrqsql6ez9/angular.component.html.png?dl=0)
 ## Add properties variables component.hmtl to show
 
 **{{hero}} **
@@ -201,6 +201,10 @@ this command generates the files for hero-detail and add the HeroDetailComponent
 
 ## Add the property input inside the **constructor** hero-detail.component.ts
   @Input() hero: Hero;
+
+## Binding heroes.component.html (HeroDetail binding)
+
+<app-hero-detail [hero]="selectedHero"></app-hero-detail>
  
 
 ## References:
