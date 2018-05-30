@@ -1,6 +1,4 @@
-**Angular 6**
-
-Is based on components, directives, services
+Angular is based on components, directives, services
 
 ## Components
 
@@ -186,6 +184,15 @@ heroes = HEROES
     <span class="badge">{{hero.id}}</span> {{hero.name}}
   </li>
 </ul>
+
+**Detail Components
+
+split up large components into smaller sub-components, each focused on a specific task or workflow
+
+HeroDetailComponent 
+
+**ng generate component hero-detail**
+this command generates the files for hero-detail and add the HeroDetailComponent  in the AppModule file
 
 ## References:
 
