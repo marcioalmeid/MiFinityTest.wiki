@@ -82,7 +82,7 @@ export class HeroesComponent implements OnInit {
 * heroes.component.spec.ts
 
 * heroes.component.html 
-![component html](https://www.dropbox.com/s/9fladzrqsql6ez9/angular.component.html.png?dl=0)
+![component html](http://marcioalmeidamendes.ml/images/angular.component.html.png)
 ## Add properties variables component.hmtl to show
 
 **{{hero}} **
