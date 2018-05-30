@@ -1,6 +1,6 @@
-Angular is based on components, directives, services
+# Introduction
 
-## Components
+Angular is based on components, directives, services like for example:
 
 app.component.ts— the component class code, written in TypeScript.
 
@@ -9,6 +9,7 @@ app.component.html— the component template, written in HTML.
 app.component.css— the component's private CSS styles.
 
 
+# Installation 
 
 Installing angular to create a project (https://cli.angular.io)
 
@@ -23,7 +24,7 @@ angular cli (-g = globally )
 
 sudo npm install -g @angular/cli
 
-##verify version
+### verify version
 ng -v  (To see version of the Angular)
 
 ## Create project
@@ -36,9 +37,10 @@ start server | specify the port |  allow public access | avoid the error Invalid
  ng serve --port 4200 --host 0.0.0.0 --disable-host-check
 
 ***
-## Create app angular 6
 
-### Create new components
+# Create application angular 6
+
+## Create new components
 ng generate component heroes
 
 Note: This command generate four files:
@@ -206,6 +208,9 @@ this command generates the files for hero-detail and add the HeroDetailComponent
 
 <app-hero-detail [hero]="selectedHero"></app-hero-detail>
  
+# Services
+
+
 
 ## References:
 
