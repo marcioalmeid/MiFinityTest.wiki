@@ -194,6 +194,15 @@ HeroDetailComponent
 **ng generate component hero-detail**
 this command generates the files for hero-detail and add the HeroDetailComponent  in the AppModule file
 
+
+## Add import in the hero-detail.component.ts
+
+  import { Component, OnInit, Input } from '@angular/core';
+
+## Add the property input inside the **constructor** hero-detail.component.ts
+  @Input() hero: Hero;
+ 
+
 ## References:
 
 https://angular.io/tutorial/toh-pt1
