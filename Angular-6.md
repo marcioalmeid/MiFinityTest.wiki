@@ -2,7 +2,7 @@
 
 Is based on components, directives, services
 
-##Components
+## Components
 
 app.component.ts— the component class code, written in TypeScript.
 
@@ -33,12 +33,12 @@ ng new my-infinity-app
 
 cd my-infinity-app
 
-##Start the server public access 
+## Start the server public access 
 start server | specify the port |  allow public access | avoid the error Invalid Host header
  ng serve --port 4200 --host 0.0.0.0 --disable-host-check
 
 ***
-##Create app angular 6
+## Create app angular 6
 
 ### Create new components
 ng generate component heroes
@@ -85,16 +85,16 @@ export class HeroesComponent implements OnInit {
 
 * heroes.component.html 
 
-##Add properties variables component.hmtl to show
+## Add properties variables component.hmtl to show
 
 **{{hero}} **
 
 
-##Last step to do is add the HeroesComponent by including the app-heroes element in _**src/app/app.component.html**_
+## Last step to do is add the HeroesComponent by including the app-heroes element in _**src/app/app.component.html**_
 
 <app-heroes></app-heroes>
 
-##Create Class 
+## Create Class 
 
 _src/app/hero.ts_
 
@@ -103,7 +103,7 @@ export class Hero {
   name: string;
 }
 
-##Create the instance
+## Create the instance
 heroes/heroes.component.ts
 ...  
  hero: Hero = {
@@ -111,7 +111,7 @@ heroes/heroes.component.ts
     name: 'Windstorm'
   };
 
-##View: heroes/heroes.component.htm
+## View: heroes/heroes.component.htm
 
 <h2>{{ hero.name }} Details</h2>
 
@@ -119,7 +119,7 @@ heroes/heroes.component.ts
 
 <div><span>name: </span>{{hero.name}}</div>
 
-##Binding
+## Binding
 
 **src/app/heroes/heroes.component.html**
 <div>
@@ -128,7 +128,7 @@ heroes/heroes.component.ts
     </label>
 </div>
 
-##Add module in AppModule src/app/app.module.ts 
+## Add module in AppModule src/app/app.module.ts 
 
 import { FormsModule } from '@angular/forms';
 
@@ -171,15 +171,15 @@ export const HEROES: Hero[] = [
   { id: 20, name: 'Tornado' }
 ];
 
-##TS  Display heroes 
+## TS  Display heroes 
 src/app/heroes/heroes.component.ts
 
 import { HEROES } from '../mock-heroes';
 
-##Create the property
+## Create the property
 heroes = HEROES
 
-##HTML
+## HTML
 <h2>My Heroes</h2>
 <ul class="heroes">
   <li>
@@ -187,7 +187,8 @@ heroes = HEROES
   </li>
 </ul>
 
-##References:
+## References:
+
 https://angular.io/tutorial/toh-pt1
 
 https://www.youtube.com/watch?v=cdlbFEsAGXo&list=PLz5rnvLVJX5VQZdTz4MTE52aKto-MoPwB
